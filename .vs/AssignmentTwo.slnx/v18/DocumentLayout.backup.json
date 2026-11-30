@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\AssignmentTwo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A7B7C56-591D-4287-B3AB-2BE609EF7876}|AssignmentTwo\\AssignmentTwo.csproj|e:\\assignmenttwo\\assignmenttwo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A7B7C56-591D-4287-B3AB-2BE609EF7876}|AssignmentTwo\\AssignmentTwo.csproj|solutionrelative:assignmenttwo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\AssignmentTwo\\AssignmentTwo\\Program.cs",
+              "RelativeDocumentMoniker": "AssignmentTwo\\Program.cs",
+              "ToolTip": "E:\\AssignmentTwo\\AssignmentTwo\\Program.cs",
+              "RelativeToolTip": "AssignmentTwo\\Program.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAowIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T20:30:09.188Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

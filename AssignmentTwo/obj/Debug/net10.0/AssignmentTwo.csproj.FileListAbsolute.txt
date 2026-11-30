@@ -1,0 +1,17 @@
+E:\AssignmentTwo\AssignmentTwo\bin\Debug\net10.0\AssignmentTwo.exe
+E:\AssignmentTwo\AssignmentTwo\bin\Debug\net10.0\AssignmentTwo.deps.json
+E:\AssignmentTwo\AssignmentTwo\bin\Debug\net10.0\AssignmentTwo.runtimeconfig.json
+E:\AssignmentTwo\AssignmentTwo\bin\Debug\net10.0\AssignmentTwo.runtimeconfig.dev.json
+E:\AssignmentTwo\AssignmentTwo\bin\Debug\net10.0\AssignmentTwo.dll
+E:\AssignmentTwo\AssignmentTwo\bin\Debug\net10.0\AssignmentTwo.pdb
+E:\AssignmentTwo\AssignmentTwo\obj\Debug\net10.0\AssignmentTwo.GeneratedMSBuildEditorConfig.editorconfig
+E:\AssignmentTwo\AssignmentTwo\obj\Debug\net10.0\AssignmentTwo.AssemblyInfoInputs.cache
+E:\AssignmentTwo\AssignmentTwo\obj\Debug\net10.0\AssignmentTwo.AssemblyInfo.cs
+E:\AssignmentTwo\AssignmentTwo\obj\Debug\net10.0\AssignmentTwo.csproj.CoreCompileInputs.cache
+E:\AssignmentTwo\AssignmentTwo\obj\Debug\net10.0\AssignmentTwo.sourcelink.json
+E:\AssignmentTwo\AssignmentTwo\obj\Debug\net10.0\AssignmentTwo.dll
+E:\AssignmentTwo\AssignmentTwo\obj\Debug\net10.0\refint\AssignmentTwo.dll
+E:\AssignmentTwo\AssignmentTwo\obj\Debug\net10.0\AssignmentTwo.pdb
+E:\AssignmentTwo\AssignmentTwo\obj\Debug\net10.0\AssignmentTwo.genruntimeconfig.cache
+E:\AssignmentTwo\AssignmentTwo\obj\Debug\net10.0\ref\AssignmentTwo.dll
+E:\AssignmentTwo\AssignmentTwo\obj\Debug\net10.0\Assignme.CE2609E4.Up2Date
